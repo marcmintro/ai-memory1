@@ -3,6 +3,10 @@
 Neue Einträge **oben** anfügen. Format:
 
 ```
+## 2026-11-29 – Claude
+- Street-Karussell (08.12.): Slide 1 auf Street-47 mit „same streets. same
+  love.“ getauscht (Marcs Wunsch). Slide, Feed-Vorschauen auf dem Mac ersetzt.
+
 ## 2026-11-27 – Claude (Nachtrag 23 Uhr, Street-Fotos)
 - Marc möchte Fotos aus der Street-Serie (`ARREL/LR_ARREL_Street/`) im Feed.
   Zwei neue Karussells gebaut und als Zweit-Posts eingeplant (E-018):

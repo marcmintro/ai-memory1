@@ -234,5 +234,7 @@ Vorlage:
   - 14b Sa 12.12. „Human.“: „Human first.“ / take a seat. / „Step by step.“ /
     keep moving.
   - Beide als zweiter Post am Tag (abends). Vor dem Namens-Drop, Label „05.01.“
+- Nachtrag 29.11. (Marc): Slide 1 im Street-Karussell ist jetzt Street-47
+  (LO/VE-Socke) mit „same streets. same love.“ statt Street-32 (zwei Typen).
 - Status: offen (Freigabe Marc). Weitere ausgewählte Street-Fotos (u. a. 17)
   liegen als Reserve in `_Sichtung_Claude_2026-11-13/street_2811/`.
