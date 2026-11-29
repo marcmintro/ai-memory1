@@ -36,7 +36,7 @@ bekommt eine neue Stimme. Details und Markentexte stehen in
 - Stand 2026-11-27 (E-016): Der Name fällt **vor Weihnachten** am 16.12.
   (Reel EMOTION 3). Kein „arrel“ mehr in Posts. Gründer: Zoran (Kroatien),
   Hyon (Südkorea), Markus (Deutschland). Verbindlich ist jetzt der Postingplan
-  `Alrerady Gone./Instagram_Postingplan_2026-11-27/`: Pins am 28.11., dann
+  `Alrerady Gone./Instagram_Postingplan_AG/`: Pins am 28.11., dann
   täglich bis 18.12., danach 27.12., 29.12., 02.01. und Website am 05.01.
   Quellen (v9.html, teaser7.html, render9.cjs, plan9.py) liegen in den
   Projektdateien unter `already-gone/_Quellen_V9/`.

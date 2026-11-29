@@ -5,7 +5,7 @@ statt sie zu löschen.
 
 ## Offen
 
-- [ ] Postingplan `Alrerady Gone./Instagram_Postingplan_2026-11-27/` von Marc abnehmen lassen
+- [ ] Postingplan `Alrerady Gone./Instagram_Postingplan_AG/` von Marc abnehmen lassen
 - [ ] Gründer-Infos (Lieblingsprodukt, Statement, Eigenschaft, „wertvoll, weil“) von Marc: PSDs in `Gruender_Infoslides_Photoshop/`, danach Slide_2 im Postingplan ersetzen
 - [ ] Cover-Headlines Interview 2 („Und was jetzt?“) und 3 („Wie wir darauf gekommen sind.“) von Marc bestätigen lassen
 - [ ] Klären: EMOTION 1 und 3 enthalten „arrel“ im Untertitel/Bild; ANWALT 1 zeigt bei 6–10 s das ALREADY-GONE-Etikett vor dem Drop; Socken-Foto 085 zeigt das alte arrel-Etikett
