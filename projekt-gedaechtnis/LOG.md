@@ -129,6 +129,12 @@ Neue Einträge **oben** anfügen. Format:
 
 ---
 
+## 2026-12-21 – Claude (Interview 3, neuer Titel)
+- Auf Marcs Wunsch Titel von Reel THE INTERVIEW 3 (So 27.12., Hyon) geändert:
+  „Wie wir darauf gekommen sind.“ → „Was der Wechsel für uns bedeutet.“
+- Beide Cover (4x5, 9x16) und Caption.txt im Postingplan-Ordner auf dem Mac
+  ersetzt; Quelle `v9.html` (a3) und `plan9.py` angepasst.
+
 ## 2026-11-10 – Claude (Referenzordner)
 - Ordner `~/Desktop/Alrerady Gone./` auf Marcs Mac gesichtet: Pitch Deck,
   Flyer, Logo-Dateien angesehen, Rest inventarisiert. Ergebnis in
