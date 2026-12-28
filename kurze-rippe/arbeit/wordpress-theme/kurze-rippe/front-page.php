@@ -34,7 +34,7 @@ get_header();
 
   <section class="statement pad">
     <div class="wrap">
-      <p id="statement"><span class="ln">Authentisch.</span> <span class="ln">Hier lernst du richtig boxen.</span> <span class="ln blue">Egal, ob du jung oder alt bist: Jeder ist willkommen.</span></p>
+      <p id="statement"><span class="ln">Authentisch.</span> <span class="ln">Hier lernst du richtig boxen.</span> <span class="ln">Egal, ob du jung oder alt bist,</span> <span class="ln blue">Jeder ist willkommen.</span></p>
       <div class="sub">
         <span class="eyebrow values">Fitness · Technik · Kondition · Spaß · Respekt</span>
       </div>
