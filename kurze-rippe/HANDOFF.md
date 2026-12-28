@@ -5,7 +5,8 @@ Zuletzt aktualisiert: 2026-12-28 (WordPress-Check) von Claude.
 ## Stand
 
 - [x] 28.12. WordPress-Zugang da (Marc meldet sich im Browser der Claude-App selbst an, kein Passwort im Chat). Admin und alle 76 Sitemap-Adressen geprüft, nur gelesen → `arbeit/wordpress-check-2026-12-28.md`. Hosting 1blu, Theme Fit Coach, 10 Plugin-Updates offen, keine geplante Sicherung, ~50 dünne Plugin-Seiten im Index.
-- [ ] Marc entscheidet: Umbau-Weg (eigenes Theme aus Blau-Entwurf als Testseite empfohlen) und Freigabe für Sicherung + Updates + Yoast-Schnellkorrekturen auf der Live-Seite.
+- [x] 28.12. Sicherung, 10 Plugin-Updates, Titel/Beschreibungen, noindex für Plugin-Seiten umgesetzt (Marcs Freigabe).
+- [ ] Marc entscheidet den Umbau-Weg (eigenes Theme aus Blau-Entwurf als Testseite empfohlen).
 
 - [x] 23.11. PDF-Export mit allen 15 Folien und fest eingebetteten Bildern erstellt und geprüft → `arbeit/praesentation-pdf/`. Marc meldet fehlende erste Bilder im PowerPoint-Export. Die PDF nutzt geprüfte hochauflösende Folienansichten und benötigt keine externen Bilddateien. Editierbarer Stand bleibt in der Live-Präsentation; PowerPoint wurde nicht repariert.
 
@@ -54,7 +55,7 @@ Zuletzt aktualisiert: 2026-12-28 (WordPress-Check) von Claude.
 
 ## Nächster Schritt
 
-WordPress: nach Marcs Freigabe zuerst Vollsicherung (UpdraftPlus), dann Updates und Yoast-Schnellkorrekturen aus `arbeit/wordpress-check-2026-12-28.md`. Danach Umbau nach `arbeit/website-entwurf/blau.html`.
+WordPress: Umbau nach `arbeit/website-entwurf/blau.html`, sobald Marc den Weg gewählt hat. Offene Punkte unten in `arbeit/wordpress-check-2026-12-28.md`.
 
 Zuerst Marcs Feedback zum Instagram-Grid und zur Materialproduktion einarbeiten. Danach die ersten Januar-Themen auswählen und dafür Aufnahmebriefings erstellen.
 Aktuelle Live-Präsentation: 15 Folien, `artifact_jovCuWh78XphC34tnPPeePoirWFQg5xb`. Neueste Ergänzung und Vorschau unter `arbeit/instagram-grid-v1/`, baut auf `arbeit/praesentation-v3/` auf. Maßgeblich sind Januar 2027 als gemeinsamer Website- und Betreuungsstart, Ankündigung nach Weihnachten 2026 und 850 €/Monat. Das einmalige Start-Paket bleibt 1.890 €. Drehtage bleiben separat. Frühere Versionen sind Verlauf.

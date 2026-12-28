@@ -55,3 +55,19 @@ geändert) und von außen über alle 76 Adressen der Sitemap.
 
 Grundlage: Website-Entwurf v1.3, blaue Variante (`arbeit/website-entwurf/blau.html`),
 von Marc am 16.11. als Basis bestätigt. Neue Tarife ab 01.01. erst, wenn beschlossen.
+
+## Umgesetzt am 28.12.2026 (Freigabe Marc: „ja“)
+
+- Vollsicherung mit UpdraftPlus (Dateien + Datenbank, 14:15, als „manuell behalten“ markiert). Liegt nur auf dem 1blu-Server, kein externer Speicher.
+- 10 Plugins aktualisiert, alle erfolgreich. Startseite, Kursplan, Trainer, FAQ, Mitgliedschaft laden danach normal.
+- Website-Titel „Boxen in Köln - Kurze Rippe der Boxclub für Amateure, Profis, Frauen“ → „Kurze Rippe Boxclub Köln“, Untertitel „Boxclub Köln Fitnessboxen Frauenboxen“ → „Boxen in Köln für alle Level“. Seitentitel jetzt z. B. „Probetraining - Kurze Rippe Boxclub Köln“.
+- Startseite: Titel „Boxen in Köln - Kurze Rippe Boxclub – gratis Probetraining“ + neue Beschreibung.
+- Eigene Beschreibungen für Probetraining, Mitgliedschaft, beide Kurspläne, Trainerteam, Gym-Miete, Kontakt, FAQ (ohne Preise, wegen möglicher neuer Tarife ab 01.01.).
+- Yoast: Veranstaltungen, Spalten, FAQ-Einzelseiten, Slider und deren Archive/Kategorien auf noindex, aus der Sitemap raus (Sitemap jetzt nur Seiten, Team, Kurse).
+
+## Noch offen
+
+- `header.php` von Fit Coach enthält fest eingebaut `robots index, follow`, `googlebot` und die alte Beschreibung mit Emoji und „Frauenboxen“. Dadurch stehen auf jeder Seite zwei Beschreibungen. Entfernen hat im Theme-Editor nicht gegriffen; erledigt sich mit dem neuen Theme oder per FTP/Child-Theme. noindex wirkt trotzdem, weil Google die strengere Angabe nimmt.
+- WordPress-Kern 6.8.13 → 7.2: erst nach Test (Theme ist alt), nicht heute.
+- Geplante automatische Sicherung + externer Speicher einrichten.
+- Alt-Texte, 2-MB-PNG, Tippfehler, LocalBusiness-Schema.

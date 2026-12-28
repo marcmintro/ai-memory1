@@ -2,6 +2,11 @@
 
 Neueste oben. Format: Datum, Entscheidung, Grund.
 
+## 2026-12-28: Wartung und SEO-Schnellkorrekturen auf der Live-Seite
+
+**Freigabe (Marc):** Vollsicherung, Plugin-Updates und Yoast-Korrekturen auf kurze-rippe.de. Umgesetzt, Details in `arbeit/wordpress-check-2026-12-28.md`. Website-Titel heißt jetzt „Kurze Rippe Boxclub Köln“. Preise bewusst nicht in Beschreibungen, weil neue Tarife ab 01.01. noch offen sind.
+**Grund:** Sicherheitsupdates waren offen, keine Sicherung vorhanden, Titel zu lang und mit „Frauenboxen“, dünne Plugin-Seiten im Index.
+
 ## 2026-11-23: PDF mit vollständig eingebetteten Folienbildern
 
 **Wunsch (Marc):** Präsentation als PDF exportieren, einschließlich aller Bilder. Im bisherigen PowerPoint-Export fehlen ihm die ersten Bilder.
