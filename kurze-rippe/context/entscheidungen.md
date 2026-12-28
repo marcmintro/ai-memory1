@@ -2,6 +2,11 @@
 
 Neueste oben. Format: Datum, Entscheidung, Grund.
 
+## 2026-12-28: Eigenes WordPress-Theme aus dem Blau-Entwurf, erst als Vorschau
+
+**Entscheidung (Marc: „Sonst kannst du einfach weitermachen“, Karte auf empfohlene Option geschlossen):** Neues Theme „Kurze Rippe“ statt Aufräumen von Fit Coach. Live erst nach Marcs OK. Frauen werden ehrlich als gemischte Gruppen beworben, nicht als eigener Kurs. KI-Sichtbarkeit (GEO) ist ausdrücklich Ziel (Marc).
+**Grund:** Fit Coach ist alt, der Entwurf ist abgestimmt, Inhalte sollen serverseitig für Google/KI lesbar sein.
+
 ## 2026-12-28: Wartung und SEO-Schnellkorrekturen auf der Live-Seite
 
 **Freigabe (Marc):** Vollsicherung, Plugin-Updates und Yoast-Korrekturen auf kurze-rippe.de. Umgesetzt, Details in `arbeit/wordpress-check-2026-12-28.md`. Website-Titel heißt jetzt „Kurze Rippe Boxclub Köln“. Preise bewusst nicht in Beschreibungen, weil neue Tarife ab 01.01. noch offen sind.

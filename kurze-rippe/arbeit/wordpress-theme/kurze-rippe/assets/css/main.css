@@ -350,3 +350,6 @@ footer{padding-block:72px 40px;border-top:1px solid var(--ink-3)}
 .entry img{height:auto;border-radius:14px;margin:24px 0}
 .entry table{width:100%;border-collapse:collapse;margin:24px 0;font-size:15px}
 .entry td,.entry th{border:1px solid var(--ink-3);padding:10px;text-align:left}
+
+/* Click-to-Chat-Knopf über die mobile Probetraining-Leiste heben */
+@media (max-width:700px){.ht-ctc,.ht_ctc_style,#ht-ctc-chat{bottom:84px!important}}
