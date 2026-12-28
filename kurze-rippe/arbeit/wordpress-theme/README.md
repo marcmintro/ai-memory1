@@ -35,3 +35,9 @@ handgeschriebene llms.txt, Bilder-Neuproduktion, Lukas-Foto, Fatih-Text.
 - Blaue Striche vor den Abschnitts-Labels entfernt, Trennlinien bei „Trag den Club“ und „Boxen für Frauen“ entfernt.
 - WhatsApp-Knopf rutscht auf dem Handy nur dann hoch, wenn die Probetraining-Leiste sichtbar ist.
 - Änderungen direkt auf dem Server per Theme-Editor-AJAX eingespielt, Inhalt per SHA-256 gegen den Repo-Stand geprüft.
+
+## v1.0.3 (28.12.2026, Kursplan-Filter)
+
+- Unter der Standortwahl („Wann du kommst“) gibt es jetzt Filter-Chips: Alle, Anfänger, Alle Level, Advanced & Sparring, Kids. Es werden nur die passenden Zeiten und Tage gezeigt.
+- Gibt es am gewählten Standort nichts Passendes (z. B. Kids am Ebertplatz), erscheint ein Hinweis mit Link zum anderen Standort.
+- Die alte Farblegende unter dem Plan ist weg, „Stand: …“ bleibt.

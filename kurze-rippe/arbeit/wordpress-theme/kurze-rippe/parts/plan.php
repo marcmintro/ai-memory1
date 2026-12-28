@@ -11,7 +11,7 @@ foreach ( kr_plan() as $loc => $days ) : ?>
 	<?php foreach ( $days as $day => $slots ) : ?>
 	<div class="day"><h4><?php echo esc_html( $day ); ?></h4>
 		<?php foreach ( $slots as $s ) : ?>
-		<div class="slot <?php echo esc_attr( $s[3] ); ?>"><time><?php echo esc_html( $s[0] ); ?></time><b><?php echo esc_html( $s[1] ); ?></b><span><?php echo esc_html( $s[2] ); ?></span></div>
+		<div class="slot <?php echo esc_attr( $s[3] ); ?>" data-type="<?php echo esc_attr( $s[3] ? $s[3] : 'all' ); ?>"><time><?php echo esc_html( $s[0] ); ?></time><b><?php echo esc_html( $s[1] ); ?></b><span><?php echo esc_html( $s[2] ); ?></span></div>
 		<?php endforeach; ?>
 	</div>
 	<?php endforeach; ?>

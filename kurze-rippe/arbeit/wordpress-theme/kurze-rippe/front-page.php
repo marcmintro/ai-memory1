@@ -154,8 +154,17 @@ get_header();
           <button role="tab" id="tab-nord" aria-selected="false" aria-controls="plan-nord" data-loc="nord">Boxclub Ebertplatz</button>
         </div>
       </div>
+      <div class="plan-filter" role="group" aria-label="Training wählen">
+        <span class="pf-label">Welches Training?</span>
+        <button type="button" class="chip" data-type="" aria-pressed="true">Alle</button>
+        <button type="button" class="chip beg" data-type="beg" aria-pressed="false">Anfänger</button>
+        <button type="button" class="chip all" data-type="all" aria-pressed="false">Alle Level</button>
+        <button type="button" class="chip adv" data-type="adv" aria-pressed="false">Advanced &amp; Sparring</button>
+        <button type="button" class="chip kid" data-type="kid" aria-pressed="false">Kids</button>
+      </div>
       <?php get_template_part( 'parts/plan' ); ?>
-      <div class="legend"><span><i style="border-color:rgba(238,236,231,.35);background:var(--ink-2)"></i>Anfänger</span><span><i style="border-color:#2b3d50;background:#141c25"></i>Advanced / Sparring</span><span><i style="border-color:#323840;background:#17191d"></i>Kids</span><span>Stand: <?php echo esc_html( kr_plan_stand() ); ?></span></div>
+      <p class="plan-empty" id="planEmpty" hidden></p>
+      <div class="legend"><span>Stand: <?php echo esc_html( kr_plan_stand() ); ?></span></div>
     </div>
   </section>
 

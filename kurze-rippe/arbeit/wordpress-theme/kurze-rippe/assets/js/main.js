@@ -13,6 +13,25 @@
   if(tabs.length){ requestAnimationFrame(function(){movePill(tabs[0])});
     window.addEventListener('resize',function(){movePill(tabs.filter(function(t){return t.getAttribute('aria-selected')==='true'})[0])}); }
 
+  /* ---------- Kursplan-Filter ---------- */
+  var chips=[].slice.call(document.querySelectorAll('.plan-filter .chip')), planType='', planEmpty=document.getElementById('planEmpty');
+  var typeName={beg:'Anfängertraining',all:'Training für alle Level',adv:'Advanced- und Sparringtraining',kid:'Kindertraining'};
+  var locName={city:'Barbarossaplatz',nord:'Ebertplatz'};
+  function curLoc(){ var t=tabs.filter(function(t){return t.getAttribute('aria-selected')==='true'})[0]; return t?t.dataset.loc:'city'; }
+  function applyFilter(){
+    var loc=curLoc(), panel=document.getElementById('plan-'+loc); if(!panel) return; var any=false;
+    [].forEach.call(panel.querySelectorAll('.day'),function(d){ var n=0;
+      [].forEach.call(d.querySelectorAll('.slot'),function(s){ var on=!planType||s.dataset.type===planType; s.classList.toggle('is-off',!on); if(on) n++; });
+      d.classList.toggle('is-off',n===0); if(n) any=true; });
+    if(planEmpty){ planEmpty.hidden=any;
+      if(!any){ var other=loc==='city'?'nord':'city', has=!!document.querySelector('#plan-'+other+' .slot[data-type="'+planType+'"]');
+        planEmpty.innerHTML='Am '+locName[loc]+' gibt es kein '+typeName[planType]+'.'+(has?' <a href="#kursplan" data-switch="'+other+'">Zeiten am '+locName[other]+' ansehen</a>':''); } }
+    if(window.gsap && !reduce){ gsap.fromTo(panel.querySelectorAll('.slot:not(.is-off)'),{y:10,opacity:0},{y:0,opacity:1,duration:.35,stagger:.02,ease:'power3.out'}); }
+  }
+  chips.forEach(function(c){ c.addEventListener('click',function(){ planType=c.dataset.type; chips.forEach(function(x){x.setAttribute('aria-pressed',x===c?'true':'false')}); applyFilter(); }); });
+  tabs.forEach(function(b){ b.addEventListener('click',applyFilter); });
+  if(planEmpty){ planEmpty.addEventListener('click',function(e){ var a=e.target.closest('[data-switch]'); if(!a) return; e.preventDefault(); var t=document.getElementById('tab-'+a.dataset.switch); if(t) t.click(); }); }
+
   /* ---------- FAQ ---------- */
   var faqList=document.getElementById('faqList');
   if(faqList){ faqList.addEventListener('click',function(e){

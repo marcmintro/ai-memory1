@@ -7,7 +7,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'KR_VERSION', '1.0.2' );
+define( 'KR_VERSION', '1.0.3' );
 
 require_once get_template_directory() . '/inc/content.php';
 
