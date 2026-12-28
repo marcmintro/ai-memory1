@@ -71,3 +71,16 @@ von Marc am 16.11. als Basis bestätigt. Neue Tarife ab 01.01. erst, wenn beschl
 - WordPress-Kern 6.8.13 → 7.2: erst nach Test (Theme ist alt), nicht heute.
 - Geplante automatische Sicherung + externer Speicher einrichten.
 - Alt-Texte, 2-MB-PNG, Tippfehler, LocalBusiness-Schema.
+
+## Frauen und KI-Sichtbarkeit (28.12., Marcs Wunsch)
+
+- Frauen ehrlich statt als Kursversprechen: FAQ „Trainieren bei euch auch Frauen?“ wieder im Index, Titel „Boxen für Frauen in Köln - Kurze Rippe Boxclub“, eigene Beschreibung. Startseiten-Beschreibung nennt „Boxtraining für Frauen und Männer“. Im neuen Theme eigener Abschnitt „Boxen für Frauen“ (gemischte Gruppen, ehrlicher Hinweis zur Umkleide Weyerstr.).
+- KI-Crawler (GPTBot, OAI-SearchBot, ChatGPT-User, PerplexityBot, ClaudeBot, Claude-SearchBot, Google-Extended, Bingbot) kommen alle durch, robots.txt sperrt nur Baidu.
+- Yoast llms.txt eingeschaltet: https://www.kurze-rippe.de/llms.txt (Auto-Auswahl, Probetraining/Mitgliedschaft/Kurspläne fehlen noch → mit dem neuen Theme eine handgeschriebene Fassung).
+
+### Plan KI-Sichtbarkeit (GEO)
+
+1. Prompt-Audit: 15–20 Fragen („Boxclub Köln“, „Boxen für Anfänger Köln“, „Boxen Frauen Köln“, „Kinderboxen Köln“, „Boxring mieten Köln“ …) in ChatGPT, Perplexity, Gemini, Claude stellen; notieren, ob Kurze Rippe genannt wird und welche Quellen zitiert werden. Monatlich wiederholen. Keine erfundenen Prozentwerte.
+2. Grundlage: Google-Unternehmensprofil für beide Standorte prüfen/anlegen, **Bing Places** (ChatGPT-Suche stützt sich stark auf Bing), Apple Maps. Überall gleicher Name, Adresse, Telefon.
+3. Im neuen Theme: LocalBusiness/SportsActivityLocation-Schema für beide Standorte, FAQ-Schema, klare Frage-Überschriften mit direkter Antwort im ersten Satz, Kursplan als echter Text statt Plugin-Tabelle, Datum „zuletzt aktualisiert“.
+4. Erwähnungen außerhalb der eigenen Seite: echte Google-Bewertungen von Mitgliedern erbitten (keine gekauften), Einträge in Köln-Listen („beste Boxclubs Köln“), YouTube-Videos mit „Boxen in Köln“ im Titel, Medienberichte (WDR Lokalzeit) verlinken. Reddit (r/koeln) nur authentisch, kein Astroturfing.
