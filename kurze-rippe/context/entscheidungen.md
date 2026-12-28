@@ -114,3 +114,7 @@ Marc hat nach mehreren Feedback-Runden („lass uns das live schalten“) die Fr
 ## 2026-12-28: Alte Seiten umleiten, eigene llms.txt
 
 Marc: „do it“. Umgeleitet werden nur Seiten, deren Inhalt jetzt vollständig auf der Startseite steht oder die leer waren (Kursplan-Seiten, Probetraining, Newsletter, Timetable-Kurse; /classes/* lieferte nach dem Themewechsel ohnehin 404). Seiten mit eigenem Inhalt (FAQ, Trainer, Team-Profile, Mitgliedschaft, Gym mieten, Kontakt) bleiben. Die Umleitungen und die llms.txt liegen im Theme, damit ein Zurückschalten auf Fit Coach alles zurücknimmt. Die llms.txt wird aus denselben Daten wie die Startseite erzeugt, damit Kursplan und Preise nicht veralten.
+
+## 2026-12-28: Blog „Aktuelles“ mit News-Kasten
+
+Marc wollte eine Blog-Unterseite „Aktuelles“ und einen kleinen News-Kasten auf der Startseite. Umgesetzt mit normalen WordPress-Beiträgen, damit er ohne Technik posten kann (Beiträge → Erstellen, Beitragsbild optional). Der Kasten sitzt zwischen Kursplan und Trainern und blendet sich aus, solange es keine veröffentlichten Beiträge gibt, damit nie ein leerer Kasten auf der Seite steht. Der erste Beitrag bleibt Entwurf, bis Marc ihn freigibt.

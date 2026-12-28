@@ -35,6 +35,7 @@ $nav = array(
 				<?php foreach ( $nav as $id => $label ) : ?>
 					<li><a href="<?php echo kr_anchor( $id ); ?>"><?php echo esc_html( $label ); ?></a></li>
 				<?php endforeach; ?>
+				<li><a href="<?php echo esc_url( kr_news_url() ); ?>">Aktuelles</a></li>
 			</ul>
 		</nav>
 		<a class="btn" href="<?php echo kr_anchor( 'probetraining' ); ?>">Probetraining</a>
@@ -45,5 +46,6 @@ $nav = array(
 	<?php foreach ( $nav as $id => $label ) : ?>
 		<a href="<?php echo kr_anchor( $id ); ?>"><?php echo esc_html( $label ); ?></a>
 	<?php endforeach; ?>
+	<a href="<?php echo esc_url( kr_news_url() ); ?>">Aktuelles</a>
 	<a class="btn" href="<?php echo kr_anchor( 'probetraining' ); ?>">14 Tage gratis testen</a>
 </div>

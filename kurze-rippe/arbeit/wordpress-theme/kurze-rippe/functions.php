@@ -7,7 +7,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'KR_VERSION', '1.0.6' );
+define( 'KR_VERSION', '1.0.7' );
 
 require_once get_template_directory() . '/inc/content.php';
 
@@ -303,6 +303,7 @@ function kr_llms_txt() {
 	$out[] = '## Seiten';
 	$out[] = '- [Startseite mit Kursen, Preisen, Kursplan und Trainern](' . $home . ')';
 	foreach ( array(
+		'aktuelles'      => 'Aktuelles aus dem Club',
 		'mitgliedschaft' => 'Mitgliedschaft und Kündigung',
 		'trainer-2'      => 'Trainerteam',
 		'faqs'           => 'Alle FAQ',
@@ -327,4 +328,36 @@ function kr_send_llms_txt() {
 	header( 'Cache-Control: public, max-age=3600' );
 	echo kr_llms_txt(); // phpcs:ignore WordPress.Security.EscapeOutput.OutputNotEscaped -- reiner Text.
 	exit;
+}
+
+/*
+ * Aktuelles (Blog): Beitragsseite und News-Karten.
+ */
+
+/** Adresse der Beitragsseite „Aktuelles“. */
+function kr_news_url() {
+	$id = (int) get_option( 'page_for_posts' );
+	return $id ? get_permalink( $id ) : home_url( '/aktuelles/' );
+}
+
+/** Eine News-Karte für Startseite und Übersicht. */
+function kr_news_card( $post ) {
+	$post = get_post( $post );
+	if ( ! $post ) {
+		return;
+	}
+	$excerpt = has_excerpt( $post ) ? get_the_excerpt( $post ) : wp_trim_words( wp_strip_all_tags( strip_shortcodes( $post->post_content ) ), 22, ' …' );
+	?>
+	<a class="news-card" href="<?php echo esc_url( get_permalink( $post ) ); ?>">
+		<?php if ( has_post_thumbnail( $post ) ) : ?>
+			<?php echo get_the_post_thumbnail( $post, 'medium_large', array( 'loading' => 'lazy', 'alt' => '' ) ); ?>
+		<?php endif; ?>
+		<span class="nb">
+			<time datetime="<?php echo esc_attr( get_the_date( 'c', $post ) ); ?>"><?php echo esc_html( get_the_date( 'j. F Y', $post ) ); ?></time>
+			<span class="nt"><?php echo esc_html( get_the_title( $post ) ); ?></span>
+			<span class="nx"><?php echo esc_html( $excerpt ); ?></span>
+			<span class="more">Weiterlesen</span>
+		</span>
+	</a>
+	<?php
 }

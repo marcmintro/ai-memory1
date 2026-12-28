@@ -168,6 +168,24 @@ get_header();
     </div>
   </section>
 
+  <!-- Aktuelles: erscheint, sobald es veröffentlichte Beiträge gibt -->
+  <?php $kr_news = get_posts( array( 'numberposts' => 3, 'post_status' => 'publish', 'suppress_filters' => false ) ); ?>
+  <?php if ( $kr_news ) : ?>
+  <section class="pad news" id="aktuelles" style="padding-top:0">
+    <div class="wrap">
+      <div class="news-box">
+        <div class="news-head">
+          <div><span class="eyebrow">Aktuelles</span><h2>Neu im Club</h2></div>
+          <a class="btn ghost" href="<?php echo esc_url( kr_news_url() ); ?>">Alle News</a>
+        </div>
+        <div class="news-grid">
+          <?php foreach ( $kr_news as $kr_post ) { kr_news_card( $kr_post ); } ?>
+        </div>
+      </div>
+    </div>
+  </section>
+  <?php endif; ?>
+
   <!-- Trainer -->
   <section class="pad" id="trainer" style="padding-top:0">
     <div class="wrap team-intro">
