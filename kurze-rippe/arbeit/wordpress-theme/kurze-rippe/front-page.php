@@ -34,7 +34,7 @@ get_header();
 
   <section class="statement pad">
     <div class="wrap">
-      <p id="statement">Abgerockt. Authentisch. Kein Schicki-Micki. Hier lernst du richtig boxen, egal ob du 8 bist oder 68.</p>
+      <p id="statement">Authentisch. Kein Schicki-Micki. Hier lernst du richtig boxen. Egal, ob du jung oder alt bist: Jeder ist willkommen.</p>
       <div class="sub">
         <span class="eyebrow values">Fitness · Technik · Kondition · Spaß · Respekt</span>
       </div>
