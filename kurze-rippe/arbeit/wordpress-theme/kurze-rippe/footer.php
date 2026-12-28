@@ -21,6 +21,12 @@ $dsg = get_page_by_path( 'datenschutz' );
 				<li><a href="<?php echo kr_anchor( 'frauen' ); ?>">Boxen für Frauen</a></li>
 				<li><a href="<?php echo kr_anchor( 'faq' ); ?>">FAQ</a></li>
 			</ul></div>
+			<div><h5>Kontakt</h5><ul>
+				<li><a href="tel:<?php echo esc_attr( preg_replace( '/\s+/', '', kr_opt( 'kr_phone' ) ) ); ?>"><?php echo esc_html( kr_opt( 'kr_phone' ) ); ?></a></li>
+				<li><a href="mailto:<?php echo esc_attr( kr_opt( 'kr_email' ) ); ?>"><?php echo esc_html( kr_opt( 'kr_email' ) ); ?></a></li>
+				<li class="muted">Weyerstraße 57, 50676 Köln</li>
+				<li class="muted">Maybachstraße 171 (Toreinfahrt), 50670 Köln</li>
+			</ul></div>
 			<div><h5>Folge uns</h5><ul>
 				<li><a href="<?php echo esc_url( kr_opt( 'kr_instagram' ) ); ?>" target="_blank" rel="noopener">Instagram</a></li>
 				<li><a href="<?php echo esc_url( kr_opt( 'kr_facebook' ) ); ?>" target="_blank" rel="noopener">Facebook</a></li>
