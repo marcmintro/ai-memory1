@@ -106,3 +106,7 @@ schon. Das Start-Paket muss Zeit und Kreativität abbilden, daher höher.
 Material. Mediatage klärt Marc nach der Vorstellung der Content-Säulen mit
 der GF. Erhöhung zum Frühling oder schon ab Januar (Neujahr) als Option.
 **Grund:** Guter Einstieg für den Club, um das in Fahrt zu bringen.
+
+## 2026-12-28: Neues Theme live geschaltet
+
+Marc hat nach mehreren Feedback-Runden („lass uns das live schalten“) die Freigabe gegeben. Vorher wurde die alte Seite auf Dinge geprüft, die erhalten bleiben müssen (Kontakt, E-Mail, Social-Links, Impressum/Datenschutz, Cookie-Banner, WhatsApp). Einzige Lücke war Kontakt auf Unterseiten: dafür kam eine Kontaktspalte in den Footer (v1.0.5). Fit Coach bleibt installiert, damit man jederzeit zurückschalten kann.

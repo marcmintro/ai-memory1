@@ -57,7 +57,8 @@ Zuletzt aktualisiert: 2026-12-28 (WordPress-Check) von Claude.
 
 ## Nächster Schritt
 
-WordPress: Nach Marcs OK Theme „Kurze Rippe“ aktivieren, danach Live-Check (Startseite, Unterseiten, Handy, Cookie-Banner, WhatsApp-Knopf), handgeschriebene llms.txt, Weiterleitungen alter Kursplan-/Kursseiten. Offene Punkte unten in `arbeit/wordpress-check-2026-12-28.md`.
+WordPress: **Theme „Kurze Rippe“ v1.0.5 ist seit 28.12.2026, 17:10 live** (Marcs OK im Thread). Vorher geprüft: keine Formulare, kein Tracking, keine Widgets; Kontakt (Tel., E-Mail, beide Adressen), Instagram/Facebook, Impressum/Datenschutz sind im neuen Footer. Nach dem Umschalten Autoptimize-Cache geleert; Live-Check ok (alle Unterseiten 200 mit H1, GSAP, Fonts, Kursfilter, FAQ, Complianz-Banner, WhatsApp-Knopf, keine JS-Fehler). Rückweg: Design → Themes → Fit Coach aktivieren (Einstellungen von Fit Coach bleiben erhalten).
+Als Nächstes: handgeschriebene llms.txt, Weiterleitungen/Aufräumen alter Kursplan-/Kursseiten (/classes/* leiten auf /timetable/event/*), H1 auf Team-Seiten, Alt-Texte, 2-MB-PNG. Offene Punkte in `arbeit/wordpress-check-2026-12-28.md`.
 
 Zuerst Marcs Feedback zum Instagram-Grid und zur Materialproduktion einarbeiten. Danach die ersten Januar-Themen auswählen und dafür Aufnahmebriefings erstellen.
 Aktuelle Live-Präsentation: 15 Folien, `artifact_jovCuWh78XphC34tnPPeePoirWFQg5xb`. Neueste Ergänzung und Vorschau unter `arbeit/instagram-grid-v1/`, baut auf `arbeit/praesentation-v3/` auf. Maßgeblich sind Januar 2027 als gemeinsamer Website- und Betreuungsstart, Ankündigung nach Weihnachten 2026 und 850 €/Monat. Das einmalige Start-Paket bleibt 1.890 €. Drehtage bleiben separat. Frühere Versionen sind Verlauf.
