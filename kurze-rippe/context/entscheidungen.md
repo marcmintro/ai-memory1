@@ -110,3 +110,7 @@ der GF. Erhöhung zum Frühling oder schon ab Januar (Neujahr) als Option.
 ## 2026-12-28: Neues Theme live geschaltet
 
 Marc hat nach mehreren Feedback-Runden („lass uns das live schalten“) die Freigabe gegeben. Vorher wurde die alte Seite auf Dinge geprüft, die erhalten bleiben müssen (Kontakt, E-Mail, Social-Links, Impressum/Datenschutz, Cookie-Banner, WhatsApp). Einzige Lücke war Kontakt auf Unterseiten: dafür kam eine Kontaktspalte in den Footer (v1.0.5). Fit Coach bleibt installiert, damit man jederzeit zurückschalten kann.
+
+## 2026-12-28: Alte Seiten umleiten, eigene llms.txt
+
+Marc: „do it“. Umgeleitet werden nur Seiten, deren Inhalt jetzt vollständig auf der Startseite steht oder die leer waren (Kursplan-Seiten, Probetraining, Newsletter, Timetable-Kurse; /classes/* lieferte nach dem Themewechsel ohnehin 404). Seiten mit eigenem Inhalt (FAQ, Trainer, Team-Profile, Mitgliedschaft, Gym mieten, Kontakt) bleiben. Die Umleitungen und die llms.txt liegen im Theme, damit ein Zurückschalten auf Fit Coach alles zurücknimmt. Die llms.txt wird aus denselben Daten wie die Startseite erzeugt, damit Kursplan und Preise nicht veralten.
