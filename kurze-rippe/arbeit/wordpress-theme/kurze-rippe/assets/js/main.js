@@ -20,12 +20,19 @@
     qa.classList.toggle('open',open); b.setAttribute('aria-expanded',open);
   }); }
 
+  /* ---------- Flow-Buttons ---------- */
+  document.querySelectorAll('.btn').forEach(function(b){
+    function pos(e){ var r=b.getBoundingClientRect(); b.style.setProperty('--fx',(e.clientX-r.left)+'px'); b.style.setProperty('--fy',(e.clientY-r.top)+'px'); b.style.setProperty('--fd',(Math.hypot(r.width,r.height)*2.2)+'px'); }
+    b.addEventListener('mouseenter',function(e){ pos(e); b.classList.add('flow-in'); });
+    b.addEventListener('mouseleave',function(e){ pos(e); b.classList.remove('flow-in'); });
+  });
+
   /* ---------- Menü & Nav ---------- */
   var nav=document.getElementById('nav'), dock=document.getElementById('dock'), menuBtn=document.getElementById('menuBtn');
   menuBtn.addEventListener('click',function(){ var o=!document.body.classList.contains('menu-open'); document.body.classList.toggle('menu-open',o); menuBtn.setAttribute('aria-expanded',o); });
   document.querySelectorAll('.sheet a').forEach(function(a){a.addEventListener('click',function(){document.body.classList.remove('menu-open');menuBtn.setAttribute('aria-expanded','false');})});
   var front=!!document.getElementById('hero');
-  function onScroll(){ var y=window.scrollY; if(front) nav.classList.toggle('solid', y>40); dock.classList.toggle('show', y>window.innerHeight*(front?0.9:0.3)); }
+  function onScroll(){ var y=window.scrollY; if(front) nav.classList.toggle('solid', y>40); var sh=y>window.innerHeight*(front?0.9:0.3); dock.classList.toggle('show', sh); document.body.classList.toggle('dock-on', sh); }
   window.addEventListener('scroll',onScroll,{passive:true}); onScroll();
 
   /* ---------- Statement: Wörter füllen sich beim Scrollen ---------- */
@@ -47,23 +54,19 @@
     r.innerHTML = r.textContent.split('').map(function(c){return c===' '?'<span class="ch">&nbsp;</span>':'<span class="ch">'+c+'</span>'}).join('');
   });
   gsap.set('#wordmark2 .ch',{yPercent:160});
-  var heroImg=document.getElementById('heroImg'), edge=document.getElementById('wipeEdge');
+  /* Bild ist sofort da, KURZE RIPPE fällt beim Laden ein */
   gsap.timeline({defaults:{ease:'expo.out'}})
-      .from('#wordmark .ch',{yPercent:110,duration:1.1,stagger:.045})
-      .from('#heroFoot .wrap > *',{y:24,opacity:0,duration:.9,stagger:.08},'-=.8')
-      .to(edge,{opacity:1,duration:.6},'-=.6');
+      .from('#heroImg img',{scale:1.14,duration:1.8},0)
+      .from('#wordmark .ch',{yPercent:110,duration:1.1,stagger:.045},0)
+      .from('#heroFoot .wrap > *',{y:24,opacity:0,duration:.9,stagger:.08},'-=.8');
 
-  /* Scrollen: KURZE RIPPE geht raus, BOX-CLUB AUS KÖLN kommt rein,
-     dann wird das Bild von links nach rechts freigelegt */
-  gsap.timeline({scrollTrigger:{trigger:'#hero',start:'top top',end:'+=220%',scrub:.6,pin:true,anticipatePin:1}})
-      .to('#heroHint',{opacity:0,duration:.06},0)
-      .to('#wordmark .ch',{yPercent:-115,ease:'power2.in',duration:.16,stagger:.008},0)
-      .to('#wordmark2 .ch',{yPercent:0,ease:'power3.out',duration:.18,stagger:.008},.16)
-      .fromTo(heroImg,{clipPath:'inset(0% 100% 0% 0%)'},{clipPath:'inset(0% 0% 0% 0%)',ease:'none',duration:.6},.4)
-      .fromTo(edge,{left:'0%'},{left:'100%',ease:'none',duration:.6},.4)
-      .to(edge,{opacity:0,duration:.05},.95)
-      .fromTo('#heroImg img',{scale:1.12,xPercent:-3},{scale:1,xPercent:0,ease:'none',duration:.6},.4)
-      .to('#wordmark2',{scale:1.08,opacity:0,ease:'power1.in',duration:.15},.85);
+  /* Scrollen: nur der Wechsel zu KULT BOX CLUB AUS KÖLN ist animiert */
+  gsap.timeline({scrollTrigger:{trigger:'#hero',start:'top top',end:'+=120%',scrub:.6,pin:true,anticipatePin:1}})
+      .to('#heroHint',{opacity:0,duration:.1},0)
+      .to('#wordmark .ch',{yPercent:-115,ease:'power2.in',duration:.3,stagger:.012},0)
+      .to('#wordmark2 .ch',{yPercent:0,ease:'power3.out',duration:.35,stagger:.012},.3)
+      .to('#heroImg img',{scale:1.06,ease:'none',duration:1},0)
+      .to('#wordmark2',{opacity:0,scale:1.05,ease:'power1.in',duration:.2},.85);
 
   /* Trainer: horizontal scrollen, während die Sektion steht (nur Desktop).
      Vor allen späteren Triggern angelegt, damit deren Positionen den Pin kennen. */

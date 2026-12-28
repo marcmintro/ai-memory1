@@ -11,7 +11,6 @@ get_header();
 <main id="top">
   <!-- Intro: Schriftzug, dann zieht das Bild auf -->
   <section class="hero" id="hero">
-    <div class="wipe-edge" id="wipeEdge" aria-hidden="true"></div>
     <div class="hero-img" id="heroImg"><img src="<?php echo kr_img( 'hero.webp' ); ?>" alt="Der Ring in der Weyerstraße, ein Boxer sitzt in der Ecke"></div>
     <div class="wordmark"><div class="h1like" id="wordmark" role="img" aria-label="Kurze Rippe, Kult Box Club aus Köln"><span class="row">Kurze</span><span class="row">Rippe</span></div><div class="wm2" id="wordmark2" aria-hidden="true"><span class="row">Kult</span><span class="row">Box Club</span><span class="row">aus Köln</span></div></div>
     <div class="hero-foot" id="heroFoot">
@@ -37,7 +36,7 @@ get_header();
     <div class="wrap">
       <p id="statement">Abgerockt. Authentisch. Kein Schicki-Micki. Hier lernst du richtig boxen, egal ob du 8 bist oder 68.</p>
       <div class="sub">
-        <span class="eyebrow">Fitness · Technik · Kondition · Spaß · Respekt</span>
+        <span class="eyebrow values">Fitness · Technik · Kondition · Spaß · Respekt</span>
       </div>
     </div>
   </section>
@@ -50,11 +49,11 @@ get_header();
         <p class="lead">Alle Kurse sind Drop-in: Du steigst ein, wann du willst. Jede Einheit dauert 90 Minuten und läuft mit Trainer in der Gruppe. Der Unterschied liegt im Trainer, jeder hat seinen eigenen Stil.</p>
       </div>
       <div class="courses">
-        <a class="course reveal" href="#kursplan"><img src="<?php echo kr_img( 'shadow.webp' ); ?>" alt="" loading="lazy"><div class="body"><span class="tag red">Neu hier?</span><h3>Anfänger&shy;training</h3><p>Für alle, die noch nie geboxt haben. Macht den Einstieg in die normalen Gruppen leichter.</p><span class="when">Mi 19:00 und Sa 13:30 · city</span></div></a>
+        <a class="course reveal" href="#kursplan"><img src="<?php echo kr_img( 'shadow.webp' ); ?>" alt="" loading="lazy"><div class="body"><span class="tag red">Neu hier?</span><h3>Anfänger&shy;training</h3><p>Für alle, die noch nie geboxt haben. Macht den Einstieg in die normalen Gruppen leichter.</p><span class="when">Mi 19:00 und Sa 13:30 · Barbarossaplatz</span></div></a>
         <a class="course reveal" href="#kursplan"><img src="<?php echo kr_img( 'gym.webp' ); ?>" alt="" loading="lazy"><div class="body"><span class="tag">Alle Level</span><h3>Boxtraining Open Level</h3><p>Aufwärmen, Sandsack, Partnerübungen, freiwilliges Sparring, zum Schluss Bauch und Kraft.</p><span class="when">Mo bis Sa · beide Standorte</span></div></a>
-        <a class="course reveal" href="#kursplan"><img src="<?php echo kr_img( 'fight.webp' ); ?>" alt="" loading="lazy"><div class="body"><span class="tag">Fortgeschritten</span><h3>Advanced &amp; Wettkampf</h3><p>Für alle mit soliden Kenntnissen oder Wettkampfambitionen im olympischen Boxen (DBV).</p><span class="when">Fr 18:00, Sa 11:30 · Di 18:30 city-nord</span></div></a>
-        <a class="course reveal" href="#kursplan"><img src="<?php echo kr_img( 'kids.webp' ); ?>" alt="" loading="lazy"><div class="body"><span class="tag">6 bis 12 Jahre</span><h3>Kinder&shy;boxen</h3><p>Spielerisch Koordination, Beweglichkeit und Respekt lernen. Mit Rene, unserem dienstältesten Trainer.</p><span class="when">Dienstag 17:00 · city</span></div></a>
-        <a class="course reveal" href="#kursplan"><img src="<?php echo kr_img( 'ropes.webp' ); ?>" alt="" loading="lazy"><div class="body"><span class="tag">Kraftausdauer</span><h3>Fitness&shy;boxen</h3><p>Bilals Training bringt dich richtig ins Schwitzen. Explosive Kraft trifft maximale Ausdauer.</p><span class="when">Samstag 11:00 · city-nord</span></div></a>
+        <a class="course reveal" href="#kursplan"><img src="<?php echo kr_img( 'fight.webp' ); ?>" alt="" loading="lazy"><div class="body"><span class="tag">Fortgeschritten</span><h3>Advanced &amp; Wettkampf</h3><p>Für alle mit soliden Kenntnissen oder Wettkampfambitionen im olympischen Boxen (DBV).</p><span class="when">Fr 18:00, Sa 11:30 · Di 18:30 Ebertplatz</span></div></a>
+        <a class="course reveal" href="#kursplan"><img src="<?php echo kr_img( 'kids.webp' ); ?>" alt="" loading="lazy"><div class="body"><span class="tag">6 bis 12 Jahre</span><h3>Kinder&shy;boxen</h3><p>Spielerisch Koordination, Beweglichkeit und Respekt lernen. Mit Rene, unserem dienstältesten Trainer.</p><span class="when">Dienstag 17:00 · Barbarossaplatz</span></div></a>
+        <a class="course reveal" href="#kursplan"><img src="<?php echo kr_img( 'ropes.webp' ); ?>" alt="" loading="lazy"><div class="body"><span class="tag">Kraftausdauer</span><h3>Fitness&shy;boxen</h3><p>Bilals Training bringt dich richtig ins Schwitzen. Explosive Kraft trifft maximale Ausdauer.</p><span class="when">Samstag 11:00 · Ebertplatz</span></div></a>
         <a class="course plain reveal" href="#kontakt"><span class="big" aria-hidden="true">1:1</span><div class="body"><span class="tag">Einzeltraining</span><h3>Personal Training</h3><p>Training genau nach deinen Zielen. Schreib uns, wir finden den passenden Trainer.</p><span class="when">Auf Anfrage</span></div></a>
       </div>
     </div>
@@ -151,8 +150,8 @@ get_header();
         <div style="display:grid;gap:22px"><span class="eyebrow">Kursplan</span><h2>Wann du kommst</h2></div>
         <div class="seg" role="tablist" aria-label="Standort wählen">
           <span class="pill" id="pill" aria-hidden="true"></span>
-          <button role="tab" id="tab-city" aria-selected="true" aria-controls="plan-city" data-loc="city">city · Weyerstr. 57</button>
-          <button role="tab" id="tab-nord" aria-selected="false" aria-controls="plan-nord" data-loc="nord">city-nord · Maybachstr. 171</button>
+          <button role="tab" id="tab-city" aria-selected="true" aria-controls="plan-city" data-loc="city">Boxclub Barbarossaplatz</button>
+          <button role="tab" id="tab-nord" aria-selected="false" aria-controls="plan-nord" data-loc="nord">Boxclub Ebertplatz</button>
         </div>
       </div>
       <?php get_template_part( 'parts/plan' ); ?>
@@ -253,8 +252,8 @@ get_header();
         <p class="lead">Eine Mitgliedschaft, beide Gyms. Trainiere da, wo es für dich gerade passt.</p>
       </div>
       <div class="spots">
-        <div class="spot reveal"><div class="k"><small>Kurze Rippe Boxclub</small>city</div><address>Weyerstraße 57<br>50676 Köln, Barbarossaplatz</address><a class="muted" href="https://www.google.com/maps/search/?api=1&amp;query=Kurze+Rippe+Boxclub+Weyerstra%C3%9Fe+57+K%C3%B6ln" target="_blank" rel="noopener">Route planen</a><span class="note">Anfänger- und Kindertraining finden hier statt. Keine separate Frauenumkleide, abschließbare Duschen zum Umziehen.</span></div>
-        <div class="spot reveal"><div class="k"><small>Kurze Rippe Boxclub</small>city-nord</div><address>Maybachstraße 171 (Toreinfahrt)<br>50670 Köln</address><a class="muted" href="https://www.google.com/maps/search/?api=1&amp;query=Maybachstra%C3%9Fe+171+50670+K%C3%B6ln" target="_blank" rel="noopener">Route planen</a><span class="note">Früher Worthoff Boxing. Samstags Fitnessboxen mit Bilal.</span></div>
+        <div class="spot reveal"><div class="k"><small>Kurze Rippe Boxclub</small>Barbarossa&shy;platz</div><address>Weyerstraße 57<br>50676 Köln, Barbarossaplatz</address><a class="muted" href="https://www.google.com/maps/search/?api=1&amp;query=Kurze+Rippe+Boxclub+Weyerstra%C3%9Fe+57+K%C3%B6ln" target="_blank" rel="noopener">Route planen</a><span class="note">Anfänger- und Kindertraining finden hier statt. Keine separate Frauenumkleide, abschließbare Duschen zum Umziehen.</span></div>
+        <div class="spot reveal"><div class="k"><small>Kurze Rippe Boxclub</small>Ebertplatz</div><address>Maybachstraße 171 (Toreinfahrt)<br>50670 Köln</address><a class="muted" href="https://www.google.com/maps/search/?api=1&amp;query=Maybachstra%C3%9Fe+171+50670+K%C3%B6ln" target="_blank" rel="noopener">Route planen</a><span class="note">Früher Worthoff Boxing. Samstags Fitnessboxen mit Bilal.</span></div>
       </div>
       <div class="contact-row reveal">
         <span class="big">Fragen? Schreib uns.</span>

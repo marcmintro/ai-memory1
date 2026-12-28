@@ -24,3 +24,14 @@ Testen ohne Livegang: Theme hochladen (nicht aktivieren), dann
 
 Offen: Weiterleitungen alter Adressen (`/boxen/` → `/#probetraining` usw.),
 handgeschriebene llms.txt, Bilder-Neuproduktion, Lukas-Foto, Fatih-Text.
+
+## v1.0.2 (28.12.2026, Marcs Feedback zur Vorschau)
+
+- Hero: Bild sofort sichtbar, „Kurze Rippe“ fällt beim Laden ein; beim Scrollen nur der Wechsel zu „Kult Box Club aus Köln“ (kein Bild-Wipe mehr).
+- Werte-Zeile „Fitness · Technik · …“ bleibt auf dem Handy in einer Zeile.
+- Kurskarten: Tag („Neu hier?“, „Alle Level“ …) steht unter dem Kurstitel.
+- Standorte heißen „Boxclub Barbarossaplatz“ (Weyerstr. 57) und „Boxclub Ebertplatz“ (Maybachstr. 171) in Kursplan-Tabs, Kurskarten und Standortkarten. Schema-Namen bleiben offiziell (city / city-nord).
+- Flow-Buttons: Füllung fließt beim Hover von der Eintrittsstelle der Maus ein.
+- Blaue Striche vor den Abschnitts-Labels entfernt, Trennlinien bei „Trag den Club“ und „Boxen für Frauen“ entfernt.
+- WhatsApp-Knopf rutscht auf dem Handy nur dann hoch, wenn die Probetraining-Leiste sichtbar ist.
+- Änderungen direkt auf dem Server per Theme-Editor-AJAX eingespielt, Inhalt per SHA-256 gegen den Repo-Stand geprüft.

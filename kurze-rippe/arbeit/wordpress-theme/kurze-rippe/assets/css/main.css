@@ -30,7 +30,7 @@ a{color:inherit}
 
 .wrap{max-width:var(--wrap);margin-inline:auto;padding-left:var(--gutter);padding-right:var(--gutter-r)}
 .eyebrow{font:600 13px/1 var(--f-body);letter-spacing:.14em;text-transform:uppercase;color:var(--concrete);display:flex;align-items:center;gap:10px}
-.eyebrow::before{content:"";width:22px;height:2px;background:var(--glove);border-radius:2px}
+
 h1,h2,h3,.h1like{font-family:var(--f-display);font-weight:900;text-transform:uppercase;line-height:.92;letter-spacing:.005em;margin:0;text-wrap:balance}
 h2{font-size:clamp(48px,7.4vw,112px)}
 h3{font-size:clamp(28px,2.6vw,38px);font-weight:800;line-height:1}
@@ -95,7 +95,7 @@ section{position:relative}
 .hero-foot .wrap{display:flex;justify-content:space-between;align-items:flex-end;gap:28px;flex-wrap:wrap}
 .hero-foot p{font-size:clamp(17px,1.4vw,20px);max-width:36ch;color:#e3e0da}
 .hero-foot .cta{display:flex;gap:12px;flex-wrap:wrap}
-.js .hero-img{clip-path:inset(0 100% 0 0)}
+
 .wipe-edge{position:absolute;top:0;bottom:0;left:0;width:2px;background:var(--glove);z-index:2;box-shadow:0 0 24px 2px rgba(var(--rgb),.55);opacity:0;pointer-events:none;will-change:transform}
 .hero-hint{position:absolute;left:50%;bottom:84px;transform:translateX(-50%);z-index:3;font:600 12px/1 var(--f-body);letter-spacing:.18em;text-transform:uppercase;color:var(--concrete)}
 @media (max-width:700px){.hero-hint{display:none}}
@@ -262,7 +262,7 @@ section{position:relative}
 .merch figure img{width:100%;height:100%;object-fit:cover;filter:var(--tint)}
 .merch figure .logo{position:absolute;right:22px;bottom:22px;width:120px;opacity:.9}
 .merch .items{display:grid;gap:0;margin:30px 0 36px}
-.merch .items div{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid var(--ink-3);font-size:17px}
+.merch .items div{display:flex;justify-content:space-between;gap:16px;padding:12px 0;font-size:17px}
 .merch .items div span:last-child{color:var(--concrete);font-size:14px}
 @media (max-width:860px){.merch{grid-template-columns:1fr}}
 
@@ -285,7 +285,7 @@ section{position:relative}
 /* Standorte / Kontakt */
 .spots{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:56px}
 .spot{border-radius:22px;background:var(--ink-2);border:1px solid var(--ink-3);padding:clamp(28px,3vw,40px);display:grid;gap:18px;align-content:start;transition:transform 320ms var(--ease-out)}
-.spot .k{font:900 clamp(56px,6vw,88px)/.85 var(--f-display);text-transform:uppercase}
+.spot .k{font:900 clamp(46px,5.2vw,80px)/.9 var(--f-display);text-transform:uppercase}
 .spot .k small{display:block;font:600 14px/1 var(--f-body);letter-spacing:.12em;color:var(--glove-hi);margin-bottom:14px}
 .spot address{font-style:normal;font-size:18px;line-height:1.5}
 .spot .note{font-size:14px;color:var(--concrete)}
@@ -332,7 +332,7 @@ footer{padding-block:72px 40px;border-top:1px solid var(--ink-3)}
 .week-panel[hidden]{display:none}
 .women{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,80px);align-items:center}
 .women .points{display:grid;gap:0;margin:30px 0 0}
-.women .points div{padding:16px 0;border-bottom:1px solid var(--ink-3);font-size:17px}
+.women .points div{padding:10px 0;font-size:17px}
 .women figure{margin:0;border-radius:22px;overflow:hidden;aspect-ratio:4/5}
 .women figure img{width:100%;height:100%;object-fit:cover;filter:var(--tint)}
 @media (max-width:860px){.women{grid-template-columns:1fr}}
@@ -352,4 +352,17 @@ footer{padding-block:72px 40px;border-top:1px solid var(--ink-3)}
 .entry td,.entry th{border:1px solid var(--ink-3);padding:10px;text-align:left}
 
 /* Click-to-Chat-Knopf über die mobile Probetraining-Leiste heben */
-@media (max-width:700px){.ht-ctc,.ht_ctc_style,#ht-ctc-chat{bottom:84px!important}}
+@media (max-width:700px){.dock-on #ht-ctc-chat{bottom:84px!important;transition:bottom 360ms var(--ease-out)}#ht-ctc-chat{transition:bottom 360ms var(--ease-out)}}
+
+/* Werte-Zeile unter dem Statement: immer eine Zeile */
+.values{white-space:nowrap;font-size:clamp(10.5px,2.9vw,13px);letter-spacing:clamp(.04em,.6vw,.14em)}
+/* Kurs-Tag unter dem Titel */
+.course .body h3{order:0}.course .body .tag{order:1}.course .body p{order:2}.course .body .when{order:3}
+/* Flow-Button: Füllung fließt von der Stelle ein, an der die Maus den Button betritt */
+.btn{position:relative;overflow:hidden;isolation:isolate}
+.btn::before{content:"";position:absolute;left:var(--fx,50%);top:var(--fy,50%);width:var(--fd,0px);height:var(--fd,0px);border-radius:50%;transform:translate(-50%,-50%) scale(0);background:var(--flow,rgba(255,255,255,.22));z-index:-1;transition:transform 520ms var(--ease-out);pointer-events:none}
+.btn.light{--flow:var(--glove)}
+.btn.ghost{--flow:var(--glove)}
+.btn{--flow:#2c4763}
+.btn.light:hover{color:#fff}
+@media (hover:hover) and (pointer:fine){.btn.flow-in::before{transform:translate(-50%,-50%) scale(1)}}
