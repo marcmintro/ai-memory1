@@ -114,6 +114,7 @@ section{position:relative}
 .statement .w{color:#3a3733;transition:color 300ms ease}
 .statement .w.on{color:var(--chalk)}
 .statement .w.red.on{color:var(--glove-hi)}
+.statement .ln{display:block}
 .statement .sub{margin-top:40px;display:flex;gap:40px;flex-wrap:wrap;align-items:flex-start}
 
 /* Kurse (Raster wie Fenriz) */

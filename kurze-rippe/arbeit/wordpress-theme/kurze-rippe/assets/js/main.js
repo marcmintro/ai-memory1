@@ -57,10 +57,14 @@
   /* ---------- Statement: Wörter füllen sich beim Scrollen ---------- */
   var st=document.getElementById('statement');
   if(!st){ return; }
-  st.innerHTML = st.textContent.split(' ').map(function(w){
-    var red = /^(richtig|boxen,)$/i.test(w);
-    return '<span class="w'+(red?' red':'')+'">'+w+'</span>';
-  }).join(' ');
+  var lines=st.querySelectorAll('.ln'); if(!lines.length){ lines=[st]; }
+  [].forEach.call(lines,function(ln){
+    var blue=ln.classList.contains('blue');
+    ln.innerHTML = ln.textContent.trim().split(/\s+/).map(function(w){
+      var red = blue || /^(richtig|boxen[.,]?)$/i.test(w);
+      return '<span class="w'+(red?' red':'')+'">'+w+'</span>';
+    }).join(' ');
+  });
   var words=[].slice.call(st.querySelectorAll('.w'));
   if(reduce || !window.gsap){ words.forEach(function(w){w.classList.add('on')}); }
 
